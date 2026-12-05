@@ -28,7 +28,7 @@
   <name>Yupiik Batch :: Metrics Relay</name>
 
   <properties>
-    <image.java.base>ossyupiik/java:17.0.9@sha256:88d42b5b803e74fe2149efb942c70d4eb6ecdadb8902c87ac030a01419b2268e</image.java.base>
+    <image.java.base>ossyupiik/java:21.0.13-alpine3@sha256:b518fea7684cc4fec31085ee611b1a1bae6448d735fd23993578b9a013af9a07</image.java.base>
     <image.java.workdir>/opt/yupiik</image.java.workdir>
     <image.native.base>scratch</image.native.base>
     <image.registry>yupiik</image.registry>
@@ -174,7 +174,7 @@
           <plugin>
             <groupId>com.google.cloud.tools</groupId>
             <artifactId>jib-maven-plugin</artifactId>
-            <version>3.4.0</version>
+            <version>3.5.3</version>
             <configuration>
               <containerizingMode>packaged</containerizingMode>
               <from>
